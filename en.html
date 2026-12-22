@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>interview-sparring: an AI sparring partner for interview prep</title>
+<meta name="description" content="An interview prep sparring partner that runs in Claude Code. It asks what an interviewer would really ask, polishes your answer from your own words, and makes you answer again.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="interview-sparring: an AI sparring partner for interview prep">
+<meta property="og:description" content="An interview prep sparring partner that runs in Claude Code. It asks what an interviewer would really ask, polishes your answer from your own words, and makes you answer again.">
+<link rel="alternate" hreflang="ko" href="https://cassiiopeia.github.io/interview-sparring/"><link rel="alternate" hreflang="en" href="https://cassiiopeia.github.io/interview-sparring/en.html">
+<link rel="icon" href="img/mark.svg">
+<link rel="preload" as="font" type="font/woff2" href="img/manrope-latin.woff2" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+<style>:root{--accent:#c2255c;--accent-deep:#a01a4a;--tint:#fde3ec;--ring:#f9cddd}</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+  <a class="brand" href="#top"><img width="40" height="40" src="img/mark.svg" alt="">interview-sparring</a>
+  <nav aria-label="On this page"><a href="#features">Features</a><a href="#start">Get started</a><a href="#storage">Storage</a><a href="#faq">FAQ</a><a href="https://github.com/Cassiiopeia/interview-sparring/blob/main/README.md">Docs <span aria-hidden="true">↗</span></a></nav>
+  <nav aria-label="Other pages"><a href="index.html" hreflang="ko" lang="ko">한국어</a><a class="pill" href="https://github.com/Cassiiopeia/interview-sparring">GitHub <span aria-hidden="true">↗</span></a></nav>
+</header>
+<main id="main">
+  <section class="hero wrap">
+    <div class="pitch">
+      <p class="tag">Interview prep sparring partner for Claude Code</p>
+      <h1>You talk,<br><em>it asks<svg viewBox="0 0 253 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 17Q128 -3 248 10Q173 9 123 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/></svg></em> again</h1>
+      <p class="lead">It asks the questions an interviewer would really ask, cuts in on the biggest problem, shows you a polished answer built from <b>your own words</b>, and makes you answer again. You never edit a file or type a command.</p>
+      <div class="actions"><a class="pill" href="#start">Make your copy <span aria-hidden="true">↓</span></a><a href="https://github.com/Cassiiopeia/interview-sparring/blob/main/README.md">Read the docs <span aria-hidden="true">↗</span></a></div>
+    </div>
+    <div class="stage"><div class="tape"></div><figure class="win paper"><figcaption><i></i><i></i><i></i><span>Claude Code</span></figcaption><pre><code><span class="mu"># once, at the start</span>
+<span class="ac">/spar init</span>
+<span class="mu"># after that, pick up where you left off</span>
+<span class="ac">/spar</span>
+<span class="mu"># a full mock interview, then a debrief</span>
+<span class="ac">/spar mock</span></code></pre></figure><figure class="win ink"><figcaption><i></i><i></i><i></i><span>one practice turn</span></figcaption><pre><code><span class="mu">you answer freely (rambling is fine)</span>
+<span class="ac">[Conclusion]</span> <span class="ac">[Judgement]</span> <span class="ac">[What I did]</span> <span class="ac">[Lesson]</span>
+<span class="mu">what changed and why, briefly</span>
+<span class="ok">the same question, again</span></code></pre></figure><svg class="sparks" aria-hidden="true" viewBox="0 0 88 96"><path fill="#ffca32" stroke="#171722" stroke-width="3" d="M38 5Q41 39 71 44Q39 49 35 83Q31 49 4 44Q34 39 38 5Z"/><path fill="var(--accent)" d="M71 60Q73 75 88 77Q74 80 71 95Q68 80 54 77Q69 74 71 60Z"/></svg><svg class="rays" aria-hidden="true" viewBox="0 0 82 68"><path d="m10 38 4-31m12 34L51 9M40 54l35-8" fill="none" stroke="var(--accent)" stroke-width="7" stroke-linecap="round"/></svg></div>
+  </section>
+  <section class="say"><div class="wrap quote"><span class="badge" aria-hidden="true">S</span><blockquote>It never invents an experience, a feeling or a number. It checks every answer against your facts ledger.</blockquote></div></section>
+  <section id="features" class="wrap">
+    <div class="intro"><h2>From where to apply to what they asked</h2><p class="lead">One folder per interview, and your material carries over to the next one.</p></div>
+    <div class="cards"><article class="card"><b aria-hidden="true">01</b><h3>Explore and apply</h3><p><code>/spar explore</code> finds candidates from official sources and a deadline calendar. <code>/spar apply</code> builds a checklist from the notice and walks the form field by field. You press submit.</p></article><article class="card"><b aria-hidden="true">02</b><h3>Documents in your words</h3><p><code>/spar writing</code> edits drafts in your words while keeping your voice, and moves finals to <code>submitted/</code>.</p></article><article class="card"><b aria-hidden="true">03</b><h3>One question at a time</h3><p><code>/spar</code> asks from what you submitted. You talk, it arranges your words into answer slots and asks again.</p></article><article class="card"><b aria-hidden="true">04</b><h3>Mock and debrief</h3><p><code>/spar mock</code> runs a full interview without interruptions, then a debrief. <code>/spar debrief</code> keeps the questions you were really asked for the next round.</p></article><article class="card"><b aria-hidden="true">05</b><h3>Practise by voice</h3><p>It reads dictated text as a transcript. Sound-alike errors in names are not graded, and it learns your corrections.</p></article><article class="card"><b aria-hidden="true">06</b><h3>Records stay private</h3><p>A pre-commit hook blocks phone numbers, email addresses, resident registration numbers and <code>.env</code> files, and encrypts <code>secret/</code>. A pre-push hook refuses to push your records to the public template.</p></article></div>
+  </section>
+  <section id="start">
+    <div class="wrap chapter">
+      <div><h2>Make your copy</h2><p class="lead"><b>Don't fork this repository.</b> A fork of a public repository is public, and your interview notes would be too. Make your own <b>private</b> repository.</p></div>
+      <ol><li><h3>Get your own private copy</h3><p>Use <b>Use this template</b> to create a private repository when your host offers it. Otherwise clone this repository and give <code>/spar init</code> an empty private repository: it becomes your <code>origin</code>, and this one stays as <code>upstream</code>.</p><div class="command"><code data-tab="0">git clone https://github.com/Cassiiopeia/interview-sparring.git</code><button type="button" hidden>Copy</button></div><small role="status"></small></li><li><h3>Open the folder in Claude Code</h3><p>Type <code>/spar init</code> and answer the questions. The first one is where your records live.</p><div class="command"><code data-tab="0">/spar init</code><button type="button" hidden>Copy</button></div><small role="status"></small></li><li><h3>Then just keep going</h3><p><code>/spar</code> alone continues where you left off. <code>/spar update</code> replaces only the engine's files and never touches <code>prep/</code> or <code>.env</code>.</p><div class="command"><code data-tab="0">/spar</code><button type="button" hidden>Copy</button></div><small role="status"></small></li></ol>
+    </div>
+  </section>
+  <section id="storage" class="wrap chapter"><div><h2>Where your records live</h2><p class="lead"><code>/spar init</code> asks first. Your records are in <code>prep/</code>.</p></div><div><table><thead><tr><th scope="col">Mode</th><th scope="col">Backup</th></tr></thead><tbody><tr><th scope="row"><b>Private repository</b> (recommended): <code>prep/</code> is committed to your private repository, <code>secret/</code> can be encrypted too</th><td><span class="ok">yes</span></td></tr><tr><th scope="row"><b>This computer only</b>: <code>prep/</code> never enters git</th><td><span class="bad">none</span></td></tr><tr><th scope="row"><b>Public repository + encryption</b>: <code>secret/</code> is committed encrypted, everything else in <code>prep/</code> is public</th><td><span class="warn">yes, rest public</span></td></tr></tbody></table><p class="reads">Inside <code>prep/</code>, folder names set the sensitivity: <code>local/</code> never leaves your computer, <code>secret/</code> is committed only as encrypted <code>.enc</code> files. See <a href="https://github.com/Cassiiopeia/interview-sparring/tree/main/example/en-job">example/en-job</a> for what the records look like.</p></div></section>
+  <section class="wrap chapter" id="faq">
+    <h2>FAQ</h2>
+    <div><details><summary>What do I need?</summary><p>Claude Code (or an agent that reads <code>AGENTS.md</code>), Python 3.10+ (standard library only), git, and <code>openssl</code> for encryption. It runs on macOS and Windows.</p></details><details><summary>Does encryption hide everything?</summary><p>Only contents are encrypted. Encrypted file names and folder layout are visible. A lost encryption key cannot be recovered, so back it up in a password manager.</p></details><details><summary>Do the pattern checks catch all personal data?</summary><p>They catch common formats, not everything. Keep names in <code>secret/</code>. Commit messages without content and never bypassing the hooks are the tutor's rules, not enforced by a hook.</p></details><details><summary>Anything to watch for when practising by voice?</summary><p>Phone keyboard dictation is accurate for many languages. Some desktop or remote agent apps ship an English-only speech model by default: switch to a multilingual model before practising in another language.</p></details><details><summary>I want to work on the engine.</summary><p>Don't run <code>/spar init</code> in your engine checkout. Rules live in <code>tutor/rules/</code>; before a pull request run <code>python3 -m pytest</code> and <code>python3 tutor/scripts/privacy_check.py scan-all</code>. See <a href="https://github.com/Cassiiopeia/interview-sparring/blob/main/README.md#contributing">Contributing</a>.</p></details></div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><img width="40" height="40" src="img/mark.svg" alt="">interview-sparring</a>
+    <a href="https://github.com/Cassiiopeia/interview-sparring">Source</a><a href="https://github.com/Cassiiopeia/interview-sparring/blob/main/README.md">Docs</a><a href="https://github.com/Cassiiopeia/interview-sparring/tree/main/tutor/rules">Rules</a><a href="https://github.com/Cassiiopeia/interview-sparring/issues">Issues</a>
+    <a href="#top">Back to top ↑</a>
+    <small>Apache License 2.0. Made by @Cassiiopeia.</small>
+  </div>
+</footer>
+<script>
+  // 고른 탭의 명령만 보이고, 복사도 보이는 그 명령만 한다.
+  for (const step of document.querySelectorAll('#start li')) {
+    const button = step.querySelector('.command button');
+    if (!button) continue;
+    const status = step.querySelector('[role=status]');
+    const visible = () => {
+      const picked = step.querySelector('input:checked');
+      return step.querySelector(`code[data-tab="${picked ? picked.value : 0}"]`);
+    };
+    const show = () => step.querySelectorAll('.command code').forEach(code => code.hidden = code !== visible());
+    show();
+    step.addEventListener('change', () => { show(); status.textContent = ''; });
+    button.hidden = false;
+    button.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(visible().innerText); status.textContent = "Copied."; }
+      catch { status.textContent = "Couldn't copy. Please select it yourself."; }
+    });
+  }
+  // 글은 숨기지 않고, 카드가 처음 보일 때만 살짝 내려앉는다.
+  if ('IntersectionObserver' in window) {
+    const land = new IntersectionObserver(entries => {
+      for (const entry of entries) if (entry.isIntersecting) { entry.target.classList.add('land'); land.unobserve(entry.target); }
+    }, {threshold: 0.25});
+    document.querySelectorAll('.quote, .card').forEach(item => land.observe(item));
+  }
+</script>
+</body>
+</html>
