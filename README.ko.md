@@ -8,7 +8,7 @@ Claude Code(그리고 `AGENTS.md` 를 읽는 에이전트)에서 도는 면접 �
 사용자는 말만 합니다. 조수가 면접관이 실제로 물을 질문을 던지고, 가장 큰 문제를 짚고, **사용자가 한 말로** 다듬은 답을
 보여 준 뒤 다시 답하게 합니다. 파일 편집이나 명령 입력은 하지 않습니다.
 
-[English README](README.md)
+[English README](README.md) · [웹사이트](https://cassiiopeia.github.io/interview-sparring/)
 
 ## 시작
 

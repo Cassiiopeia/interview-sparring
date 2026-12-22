@@ -8,7 +8,7 @@ An AI sparring partner for interview prep that runs in Claude Code (and other ag
 You talk; it asks the questions an interviewer would really ask, cuts in on the biggest problem, shows you a polished
 answer built from your own words, and makes you answer again. You never edit a file or type a command.
 
-[한국어 README](README.ko.md)
+[한국어 README](README.ko.md) · [Website](https://cassiiopeia.github.io/interview-sparring/en.html)
 
 ## Quick start
 
