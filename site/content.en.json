@@ -1,0 +1,98 @@
+{
+  "lang": "en",
+  "page": "en.html",
+  "title": "interview-sparring: an AI sparring partner for interview prep",
+  "description": "An interview prep sparring partner that runs in Claude Code. It asks what an interviewer would really ask, polishes your answer from your own words, and makes you answer again.",
+  "brand": "interview-sparring",
+  "mark": "S",
+  "accent": "#c2255c", "accent_deep": "#a01a4a", "tint": "#fde3ec", "ring": "#f9cddd",
+  "repo_url": "https://github.com/Cassiiopeia/interview-sparring",
+  "skip": "Skip to content",
+  "nav_label": "On this page", "links_label": "Other pages",
+  "nav": {"features": "Features", "start": "Get started", "storage": "Storage", "faq": "FAQ"},
+  "docs": {"label": "Docs", "href": "https://github.com/Cassiiopeia/interview-sparring/blob/main/README.md"},
+  "other": {"href": "index.html", "lang": "ko", "name": "한국어"},
+  "alternates": [{"lang": "ko", "href": "https://cassiiopeia.github.io/interview-sparring/"}, {"lang": "en", "href": "https://cassiiopeia.github.io/interview-sparring/en.html"}],
+  "hero": {
+    "tag": "Interview prep sparring partner for Claude Code",
+    "h1_1": "You talk,",
+    "h1_em": "it asks",
+    "h1_3": "again",
+    "lead": "It asks the questions an interviewer would really ask, cuts in on the biggest problem, shows you a polished answer built from <b>your own words</b>, and makes you answer again. You never edit a file or type a command.",
+    "cta": "Make your copy", "cta_href": "#start",
+    "second": "Read the docs", "second_href": "https://github.com/Cassiiopeia/interview-sparring/blob/main/README.md"
+  },
+  "card": {"title": "Claude Code", "lines": [
+    "{m}# once, at the start{/m}",
+    "{a}/spar init{/a}",
+    "{m}# after that, pick up where you left off{/m}",
+    "{a}/spar{/a}",
+    "{m}# a full mock interview, then a debrief{/m}",
+    "{a}/spar mock{/a}"
+  ]},
+  "output": {"title": "one practice turn", "lines": [
+    "{m}you answer freely (rambling is fine){/m}",
+    "{a}[Conclusion]{/a} {a}[Judgement]{/a} {a}[What I did]{/a} {a}[Lesson]{/a}",
+    "{m}what changed and why, briefly{/m}",
+    "{g}the same question, again{/g}"
+  ]},
+  "quote": "It never invents an experience, a feeling or a number. It checks every answer against your facts ledger.",
+  "features": {
+    "title": "From where to apply to what they asked",
+    "lead": "One folder per interview, and your material carries over to the next one.",
+    "items": [
+      {"h": "Explore and apply", "p": "<code>/spar explore</code> finds candidates from official sources and a deadline calendar. <code>/spar apply</code> builds a checklist from the notice and walks the form field by field. You press submit."},
+      {"h": "Documents in your words", "p": "<code>/spar writing</code> edits drafts in your words while keeping your voice, and moves finals to <code>submitted/</code>."},
+      {"h": "One question at a time", "p": "<code>/spar</code> asks from what you submitted. You talk, it arranges your words into answer slots and asks again."},
+      {"h": "Mock and debrief", "p": "<code>/spar mock</code> runs a full interview without interruptions, then a debrief. <code>/spar debrief</code> keeps the questions you were really asked for the next round."},
+      {"h": "Practise by voice", "p": "It reads dictated text as a transcript. Sound-alike errors in names are not graded, and it learns your corrections."},
+      {"h": "Records stay private", "p": "A pre-commit hook blocks phone numbers, email addresses, resident registration numbers and <code>.env</code> files, and encrypts <code>secret/</code>. A pre-push hook refuses to push your records to the public template."}
+    ]
+  },
+  "start": {
+    "title": "Make your copy",
+    "lead": "<b>Don't fork this repository.</b> A fork of a public repository is public, and your interview notes would be too. Make your own <b>private</b> repository.",
+    "steps": [
+      {"h": "Get your own private copy", "p": "Use <b>Use this template</b> to create a private repository when your host offers it. Otherwise clone this repository and give <code>/spar init</code> an empty private repository: it becomes your <code>origin</code>, and this one stays as <code>upstream</code>.", "tabs": [
+        {"label": "clone", "code": "git clone https://github.com/Cassiiopeia/interview-sparring.git"}
+      ]},
+      {"h": "Open the folder in Claude Code", "p": "Type <code>/spar init</code> and answer the questions. The first one is where your records live.", "tabs": [
+        {"label": "Claude Code", "code": "/spar init"}
+      ]},
+      {"h": "Then just keep going", "p": "<code>/spar</code> alone continues where you left off. <code>/spar update</code> replaces only the engine's files and never touches <code>prep/</code> or <code>.env</code>.", "tabs": [
+        {"label": "Claude Code", "code": "/spar"}
+      ]}
+    ]
+  },
+  "table": {
+    "id": "storage",
+    "title": "Where your records live",
+    "lead": "<code>/spar init</code> asks first. Your records are in <code>prep/</code>.",
+    "head": ["Mode", "Backup"],
+    "rows": [
+      ["<b>Private repository</b> (recommended): <code>prep/</code> is committed to your private repository, <code>secret/</code> can be encrypted too", "yes", "ok"],
+      ["<b>This computer only</b>: <code>prep/</code> never enters git", "none", "bad"],
+      ["<b>Public repository + encryption</b>: <code>secret/</code> is committed encrypted, everything else in <code>prep/</code> is public", "yes, rest public", "warn"]
+    ],
+    "note": "Inside <code>prep/</code>, folder names set the sensitivity: <code>local/</code> never leaves your computer, <code>secret/</code> is committed only as encrypted <code>.enc</code> files. See <a href=\"https://github.com/Cassiiopeia/interview-sparring/tree/main/example/en-job\">example/en-job</a> for what the records look like."
+  },
+  "faq": {
+    "title": "FAQ",
+    "items": [
+      {"q": "What do I need?", "a": "Claude Code (or an agent that reads <code>AGENTS.md</code>), Python 3.10+ (standard library only), git, and <code>openssl</code> for encryption. It runs on macOS and Windows."},
+      {"q": "Does encryption hide everything?", "a": "Only contents are encrypted. Encrypted file names and folder layout are visible. A lost encryption key cannot be recovered, so back it up in a password manager."},
+      {"q": "Do the pattern checks catch all personal data?", "a": "They catch common formats, not everything. Keep names in <code>secret/</code>. Commit messages without content and never bypassing the hooks are the tutor's rules, not enforced by a hook."},
+      {"q": "Anything to watch for when practising by voice?", "a": "Phone keyboard dictation is accurate for many languages. Some desktop or remote agent apps ship an English-only speech model by default: switch to a multilingual model before practising in another language."},
+      {"q": "I want to work on the engine.", "a": "Don't run <code>/spar init</code> in your engine checkout. Rules live in <code>tutor/rules/</code>; before a pull request run <code>python3 -m pytest</code> and <code>python3 tutor/scripts/privacy_check.py scan-all</code>. See <a href=\"https://github.com/Cassiiopeia/interview-sparring/blob/main/README.md#contributing\">Contributing</a>."}
+    ]
+  },
+  "links": [
+    {"label": "Source", "href": "https://github.com/Cassiiopeia/interview-sparring"},
+    {"label": "Docs", "href": "https://github.com/Cassiiopeia/interview-sparring/blob/main/README.md"},
+    {"label": "Rules", "href": "https://github.com/Cassiiopeia/interview-sparring/tree/main/tutor/rules"},
+    {"label": "Issues", "href": "https://github.com/Cassiiopeia/interview-sparring/issues"}
+  ],
+  "back_top": "Back to top",
+  "footnote": "Apache License 2.0. Made by @Cassiiopeia.",
+  "choose": "Choose a format", "copy": "Copy", "copied": "Copied.", "copy_failed": "Couldn't copy. Please select it yourself."
+}
